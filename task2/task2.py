@@ -2,7 +2,7 @@ from typing import Callable
 from re import findall
 
 def generator_numbers(text: str):
-    numbers = findall(r"\d+\.\d+", text) # Шукаємо числа в string і записуємо їх як список
+    numbers = findall(r" \d+\.\d+ ", text) # Шукаємо числа в string і записуємо їх як список
     for num in numbers:
         yield num # Повертаємо кожне число
 def sum_profit(text: str, func: Callable):
